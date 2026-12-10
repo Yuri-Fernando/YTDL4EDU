@@ -39,18 +39,15 @@ O projeto foi desenvolvido para:
 
 Fluxo principal:
 
-```text
-URL do YouTube
-      ↓
-Análise do conteúdo
-      ↓
-Seleção de qualidade / formato
-      ↓
-Estimativa de tamanho
-      ↓
-Download
-      ↓
-Conteúdo disponível offline
+```mermaid
+flowchart TB
+    n1["URL do YouTube"]
+    n2["Análise do conteúdo"]
+    n3["Seleção de qualidade / formato"]
+    n4["Estimativa de tamanho"]
+    n5["Download"]
+    n6["Conteúdo disponível offline"]
+    n1 --> n2 --> n3 --> n4 --> n5 --> n6
 ```
 
 ### Componentes principais
@@ -90,40 +87,31 @@ Conteúdo disponível offline
 
 ### Fluxo de uso
 
-```text
-1. Executar o programa
-        ↓
-2. Informar URL do vídeo ou playlist
-        ↓
-3. Analisar opções disponíveis
-        ↓
-4. Selecionar qualidade / resolução
-        ↓
-5. Selecionar formato
-        ↓
-6. Processar o download
-        ↓
-7. Salvar conteúdo localmente
-        ↓
-8. Utilizar offline
+```mermaid
+flowchart TB
+    n1["1. Executar o programa"]
+    n2["2. Informar URL do vídeo ou playlist"]
+    n3["3. Analisar opções disponíveis"]
+    n4["4. Selecionar qualidade / resolução"]
+    n5["5. Selecionar formato"]
+    n6["6. Processar o download"]
+    n7["7. Salvar conteúdo localmente"]
+    n8["8. Utilizar offline"]
+    n1 --> n2 --> n3 --> n4 --> n5 --> n6 --> n7 --> n8
 ```
 
 ### Exemplo de fluxo
 
-```text
-Usuário
-   ↓
-URL do YouTube
-   ↓
-yt-dlp
-   ↓
-Formatos disponíveis
-   ↓
-Qualidade escolhida
-   ↓
-Download
-   ↓
-Arquivo local
+```mermaid
+flowchart TB
+    n1["Usuário"]
+    n2["URL do YouTube"]
+    n3["yt-dlp"]
+    n4["Formatos disponíveis"]
+    n5["Qualidade escolhida"]
+    n6["Download"]
+    n7["Arquivo local"]
+    n1 --> n2 --> n3 --> n4 --> n5 --> n6 --> n7
 ```
 
 ---
