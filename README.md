@@ -233,7 +233,7 @@ Os arquivos são salvos na pasta `Downloads` do usuário. Comandos não reexecut
 
 ```text
 YTDL4EDU/
-├── youtube_downloader.ipynb   # código: download, listagem de formatos e estimativa de tamanho
+├── youtube_downloader.ipynb   # download, formatos, tamanho
 └── README.md
 ```
 
